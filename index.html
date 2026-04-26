@@ -1,0 +1,88 @@
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dubby"s Quiz App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+     <header>
+      <h1 id="dashboard">Dubby's Quiz App </h1>
+       <div id="Modebtn">
+         <div id="switch"></div>
+         <p id="dark">Dark Mode</p>
+       </div>
+    </header>
+    <div class="quiz-container">
+      <!-- Start Screen -->
+      <div id="startScreen" class="card">
+        <div class="start-inner">
+          <div class="big">The Ultimate Beginner<br /><span>Challenge</span></div>
+          <p>
+            Welcome, you have a total of 10 questions covering JavaScript, CSS, HTML and web-development
+            fundamentals. Pick the correct answer for each question. give it your best shot. Have fun learning!
+          </p>
+          <button class="start-btn" id="startBtn">Start Quiz →</button>
+        </div>
+      </div>
+
+      <!-- Quiz Screen -->
+      <div id="quizScreen">
+        <div class="header">
+          <div class="logo">Quiz<span>.</span>App</div>
+          <div class="progress-label" id="progressLabel">1 / 10</div>
+        </div>
+
+        <div class="progress-track">
+          <div class="progress-fill" id="progressFill" style="width: 10%"></div>
+        </div>
+
+        <div class="card" id="quizCard">
+            <h2 id="progress" style="display: none">Question 1 of 7</h2>
+          <div class="question-number" id="questionNumber">Question 01</div>
+          <div class="question" id="questionText"></div>
+          <div class="options" id="optionsContainer"></div>
+
+           <div class="next-btn" id="nextBtn" >
+            <button id="previousBtn">Previous</button>
+            <button id="nextBtn">Next</button>
+          </div>
+         
+        </div>
+      </div>
+
+
+
+        <!-- Results Scren -->
+      <div id="resultsScreen" class="card">
+        <div class="results-inner">
+          <div class="score-center">
+            <div class="score-num" id="scoreNum">0</div>
+            <div class="score-denom" id="scoreDenom">/10</div>
+          </div>
+
+          <div class="result-title" id="resultTitle">Well done!</div>
+          <div class="result-sub" id="resultSub">,jbkjbkj</div>
+
+          <div class="stats-row">
+            <div class="stat">
+              <div class="stat-val green" id="correctCount">0</div>
+              <div class="stat-label">Correct</div>
+            </div>
+            <div class="stat">
+              <div class="stat-val red" id="wrongCount">0</div>
+              <div class="stat-label">Wrong</div>
+            </div>
+          </div>
+
+          <button class="restart-btn" id="restartBtn">↺ Restart Quiz</button>
+        </div>
+      </div>
+    </div>
+      
+
+    <script src="app.js"></script>
+  </body>
+</html>
