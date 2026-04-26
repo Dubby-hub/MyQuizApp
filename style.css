@@ -11,7 +11,7 @@ body {
 }
 
 header{
-    margin-top: 50px;
+    margin-top: 20px;
     padding: 20px;
 }
 
@@ -20,7 +20,7 @@ header{
   max-width: 640px;
   margin-left: 30%;
   margin-top: 50px;
-  height: 400px;
+  height: 300px;
 }
 
 .card {
